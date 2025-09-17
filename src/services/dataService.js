@@ -55,7 +55,7 @@ const initializeDatabase = () => {
           price: 45,
           quantity: 15,
           minStock: 5,
-          image: "/images/boerewors-roll.avif"
+          image: "./images/boerewors-rolls.avif"
         },
         {
           id: 3,
@@ -65,7 +65,7 @@ const initializeDatabase = () => {
           price: 75,
           quantity: 12,
           minStock: 4,
-          image: "/images/fish-chips.jpg"
+          image: "./images/fish-and-chips.jpg"
         },
         {
           id: 4,
@@ -75,7 +75,7 @@ const initializeDatabase = () => {
           price: 65,
           quantity: 18,
           minStock: 6,
-          image: "/images/beef-burger.jpg"
+          image: "./images/beef-burger.jpg"
         },
         {
           id: 5,
@@ -85,7 +85,7 @@ const initializeDatabase = () => {
           price: 60,
           quantity: 16,
           minStock: 5,
-          image: "/images/chicken-burger.jpg"
+          image: "./images/chicken-burger.webp"
         },
         {
           id: 6,
@@ -95,7 +95,7 @@ const initializeDatabase = () => {
           price: 35,
           quantity: 25,
           minStock: 8,
-          image: "/images/hot-dog.jpg"
+          image: "./images/hot-dog.png"
         },
 
         // Main Meal
@@ -107,7 +107,7 @@ const initializeDatabase = () => {
           price: 95,
           quantity: 15,
           minStock: 5,
-          image: "/images/papa-morogo-meat.jpg"
+          image: "./images/papa-and-moroho-meat.jpeg"
         },
         {
           id: 8,
@@ -117,7 +117,7 @@ const initializeDatabase = () => {
           price: 110,
           quantity: 12,
           minStock: 4,
-          image: "/images/samp-beans-chicken.jpg"
+          image: "./images/Samp-and-beans-chicken.jpg"
         },
         {
           id: 9,
@@ -127,7 +127,7 @@ const initializeDatabase = () => {
           price: 120,
           quantity: 10,
           minStock: 4,
-          image: "/images/beef-stew-papa.jpg"
+          image: "./images/Traditional Beef Stew with Papa.jpg"
         },
         {
           id: 10,
@@ -137,7 +137,7 @@ const initializeDatabase = () => {
           price: 115,
           quantity: 14,
           minStock: 5,
-          image: "/images/grilled-chicken-rice.jpg"
+          image: "./images/Grilled Chicken with Rice.jpg"
         },
         {
           id: 11,
@@ -147,7 +147,7 @@ const initializeDatabase = () => {
           price: 130,
           quantity: 8,
           minStock: 3,
-          image: "/images/lamb-curry-rice.jpg"
+          image: "./images/Indian-Lamb-Curry.jpg"
         },
         {
           id: 12,
@@ -157,7 +157,7 @@ const initializeDatabase = () => {
           price: 105,
           quantity: 10,
           minStock: 4,
-          image: "/images/pork-chops-vegetables.jpg"
+          image: "./images/Air-Flyer-Pork-Chops-2.jpg"
         },
 
         // Desserts
@@ -169,7 +169,7 @@ const initializeDatabase = () => {
           price: 25,
           quantity: 20,
           minStock: 6,
-          image: "/images/milk-tart.jpg"
+          image: "./images/milk-tart.webp"
         },
         {
           id: 14,
@@ -179,7 +179,7 @@ const initializeDatabase = () => {
           price: 20,
           quantity: 25,
           minStock: 8,
-          image: "/images/koeksisters.jpg"
+          image: "./images/koeksister.jpg"
         },
         {
           id: 15,
@@ -189,7 +189,7 @@ const initializeDatabase = () => {
           price: 15,
           quantity: 40,
           minStock: 10,
-          image: "/images/ice-cream.jpg"
+          image: "./images/ice-cream.jpg"
         },
         {
           id: 16,
@@ -199,7 +199,7 @@ const initializeDatabase = () => {
           price: 30,
           quantity: 15,
           minStock: 5,
-          image: "/images/chocolate-cake.jpg"
+          image: "./images/chocolate-cake.jpg"
         },
         {
           id: 17,
@@ -209,7 +209,7 @@ const initializeDatabase = () => {
           price: 35,
           quantity: 12,
           minStock: 4,
-          image: "/images/apple-crumble.jpg"
+          image: "./images/apple-crumble-square.jpeg"
         },
         {
           id: 18,
@@ -219,7 +219,7 @@ const initializeDatabase = () => {
           price: 18,
           quantity: 22,
           minStock: 7,
-          image: "/images/custard-jelly.jpg"
+          image: "./images/strawberry-and-custard-jelly-cups.webp"
         },
 
         // Snacks
@@ -231,7 +231,7 @@ const initializeDatabase = () => {
           price: 40,
           quantity: 18,
           minStock: 6,
-          image: "/images/vetkoek-mince.jpg"
+          image: "./images/Vetkoek-with-mince.jpg"
         },
         {
           id: 20,
@@ -241,7 +241,7 @@ const initializeDatabase = () => {
           price: 55,
           quantity: 15,
           minStock: 5,
-          image: "images/biltong.avif"
+          image: "./images/biltong.avif"
         },
         {
           id: 21,
@@ -251,7 +251,7 @@ const initializeDatabase = () => {
           price: 30,
           quantity: 20,
           minStock: 6,
-          image: "/images/meat-pie.jpg"
+          image: "./images/meat-pie.jpg"
         },
         {
           id: 22,
@@ -261,7 +261,7 @@ const initializeDatabase = () => {
           price: 22,
           quantity: 25,
           minStock: 8,
-          image: "/images/scones-jam.jpg"
+          image: "./images/scones.jpg"
         },
         {
           id: 23,
@@ -271,7 +271,7 @@ const initializeDatabase = () => {
           price: 18,
           quantity: 30,
           minStock: 10,
-          image: "/images/rusks.jpg"
+          image: "./images/Rusk.jpg"
         },
         {
           id: 24,
@@ -281,29 +281,7 @@ const initializeDatabase = () => {
           price: 25,
           quantity: 22,
           minStock: 7,
-          image: "/images/samosas.jpg"
-        },
-
-        // Side Dish
-        {
-          id: 25,
-          name: "Papa Portion",
-          description: "Creamy maize meal porridge, the perfect accompaniment to any meal",
-          category: "Side Dish",
-          price: 15,
-          quantity: 35,
-          minStock: 10,
-          image: "/images/papa.jpg"
-        },
-        {
-          id: 26,
-          name: "Rice Portion",
-          description: "Fluffy steamed white rice, lightly seasoned",
-          category: "Side Dish",
-          price: 12,
-          quantity: 40,
-          minStock: 12,
-          image: "/images/rice.jpg"
+          image: "./images/samosa.jpg"
         },
         {
           id: 27,
@@ -313,17 +291,17 @@ const initializeDatabase = () => {
           price: 20,
           quantity: 30,
           minStock: 10,
-          image: "/images/chips.jpg"
+          image: "./images/chips.jpeg"
         },
         {
           id: 28,
-          name: "Morogo (Spinach)",
+          name: "Mohogo (Spinach)",
           description: "Traditional wild spinach sautéed with onions and tomatoes",
           category: "Side Dish",
           price: 18,
           quantity: 25,
           minStock: 8,
-          image: "/images/morogo.jpg"
+          image: "./images/moroho.webp"
         },
         {
           id: 29,
@@ -333,7 +311,7 @@ const initializeDatabase = () => {
           price: 15,
           quantity: 28,
           minStock: 9,
-          image: "/images/coleslaw.jpg"
+          image: "./images/coleslaw.jpg"
         },
         {
           id: 30,
@@ -343,7 +321,7 @@ const initializeDatabase = () => {
           price: 22,
           quantity: 26,
           minStock: 8,
-          image: "/images/mixed-vegetables.jpg"
+          image: "./images/mixed-vegetables-recipe.jpg"
         },
 
         // Beverages
@@ -355,7 +333,7 @@ const initializeDatabase = () => {
           price: 12,
           quantity: 50,
           minStock: 15,
-          image: "/images/rooibos-tea.jpg"
+          image: "./images/booibos.jpg"
         },
         {
           id: 32,
@@ -365,7 +343,7 @@ const initializeDatabase = () => {
           price: 18,
           quantity: 45,
           minStock: 12,
-          image: "/images/coffee.jpg"
+          image: "./images/flat-white-3402c4f.jpg"
         },
         {
           id: 33,
@@ -375,7 +353,7 @@ const initializeDatabase = () => {
           price: 15,
           quantity: 40,
           minStock: 10,
-          image: "/images/mageu.jpg"
+          image: "./images/Mageu.png"
         },
         {
           id: 34,
@@ -385,7 +363,7 @@ const initializeDatabase = () => {
           price: 20,
           quantity: 35,
           minStock: 10,
-          image: "/images/orange-juice.jpg"
+          image: "./images/orange.jpeg"
         },
         {
           id: 35,
@@ -395,7 +373,7 @@ const initializeDatabase = () => {
           price: 18,
           quantity: 38,
           minStock: 10,
-          image: "/images/ginger-beer.jpg"
+          image: "./images/ginger.jpg"
         },
         {
           id: 36,
@@ -405,7 +383,7 @@ const initializeDatabase = () => {
           price: 15,
           quantity: 60,
           minStock: 20,
-          image: "/images/soft-drinks.jpg"
+          image: "./images/drink.jpg"
         }
       ],
       sales: [],
